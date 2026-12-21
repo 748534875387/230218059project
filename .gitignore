@@ -1,0 +1,7 @@
+/.pgtest/
+/.modules/
+/.gopath/
+/data/
+/TrackSprint.exe*
+/.env
+
